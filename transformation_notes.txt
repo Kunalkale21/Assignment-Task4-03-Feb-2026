@@ -1,0 +1,163 @@
+Power BI Transformation Notes – HR Analytics Dataset
+
+Objective
+
+To clean, transform, and prepare HR Analytics data using Power Query Editor in Power BI for building meaningful visuals and insights.
+
+
+---
+
+Step 1: Data Import
+
+Imported HR Analytics CSV file using Get Data → Text/CSV.
+
+Selected Transform Data to open Power Query Editor for preprocessing.
+
+
+Purpose: Ensure raw data is reviewed and cleaned before loading into the model.
+
+
+---
+
+Step 2: Data Understanding
+
+Checked column names, data types, and sample values.
+
+Identified irrelevant columns, missing values, and incorrect data types.
+
+
+Tools Used: Column headers, data type icons, column quality view.
+
+
+---
+
+Step 3: Remove & Rename Columns
+
+Removed unnecessary columns such as EmployeeCount, Over18, and duplicate identifiers.
+
+Renamed columns for clarity:
+
+EmpID → Employee_ID
+
+MonthlyIncome → Salary
+
+
+
+Purpose: Reduce noise and improve readability for reporting.
+
+
+---
+
+Step 4: Handling Missing Values
+
+Identified missing values in numeric columns like Age and Salary.
+
+Replaced null values:
+
+Numeric columns → Replaced with Average value
+
+Text columns → Replaced with "Unknown"
+
+
+
+Tools Used: Transform → Replace Values / Remove Blank Rows.
+
+
+---
+
+Step 5: Data Type Correction
+
+Corrected data types to ensure accurate calculations:
+
+Age → Whole Number
+
+Salary → Decimal Number
+
+HireDate → Date
+
+Attrition → Text
+
+
+
+Purpose: Prevent errors in visuals and aggregations.
+
+
+---
+
+Step 6: Split & Merge Columns
+
+Split EmployeeName into:
+
+First_Name
+
+Last_Name
+
+
+Used Split Column → By Delimiter (Space).
+
+
+Optional: Merged columns when required using Merge Columns.
+
+
+---
+
+Step 7: Conditional Columns Creation
+
+Age Group Column
+
+Created a new column Age_Group using conditional logic:
+
+Age < 30 → Young
+
+Age 30–45 → Mid Age
+
+Age > 45 → Senior
+
+
+Salary Band Column
+
+Created Salary_Band column:
+
+< 30000 → Low Salary
+
+30000–60000 → Medium Salary
+
+> 60000 → High Salary
+
+
+
+
+Purpose: Enable segmentation and better visual analysis.
+
+
+---
+
+Step 8: Apply Changes
+
+Clicked Close & Apply to load transformed data into Power BI model.
+
+
+Result: Clean, structured, and analysis-ready dataset.
+
+
+---
+
+Step 9: Ready for Visualization
+
+The transformed data supports:
+
+Attrition analysis by department
+
+Salary comparison across age groups
+
+Employee distribution by salary band
+
+
+Outcome: Improved data quality and meaningful insights through visuals.
+
+
+---
+
+Conclusion
+
+Power Query transformations
